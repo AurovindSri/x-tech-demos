@@ -1,8 +1,42 @@
 # Tech Demo Lab
 
-Tech Demo Lab is a static web app. Each page teaches one idea from a public X post: what it is, why it matters, how it works, and a simulation you can run in the browser.
+Tech Demo Lab is a portfolio web app that turns eight public engineering posts into short lessons. Each topic page explains what the idea is, why it matters, and how it works, then gives you a simulation to try in the browser.
 
-Demos do not call APIs, models, clusters, or databases. There are no API keys and no backend.
+**Live demo:** https://tech-demo-lab.apps.grok.bot
+
+The demos are simulated. They do not call a model, a cluster, a database, or a search API, and the app needs no API keys or backend.
+
+## Features
+
+- Home page with a card for every topic, text search, and category filters
+- The same five sections on every topic page: What it is, Why it matters and where it's used, How it works, Try it, and Source
+- Step-by-step explanations with a diagram you can play or step through
+- Interactive demos for agent loops, LLM evals, an MCP search gateway, Kubernetes scheduling, Redis versus read replicas, Kafka hot partitions, Search Console regex filters, and model quantization
+- Source section with the public post, its author, the post text, and the links from that post
+- Light and dark themes, a responsive layout, and keyboard-accessible controls
+- Topic content loaded from one file per topic, so a new page can be added without editing a registry
+
+## Tech stack
+
+- React 19 and TypeScript
+- Vite
+- React Router
+- CSS with light and dark theme variables
+- No backend, database, or API keys
+
+## Topic pages
+
+| Page | Topic |
+| --- | --- |
+| `/` | Home, with search and category filters |
+| `/topics/agent-harnesses` | Agent harnesses |
+| `/topics/llm-evaluations` | LLM evaluations |
+| `/topics/mcp-search-gateway` | Shared MCP search gateway |
+| `/topics/kubernetes-scheduling` | Kubernetes pod scheduling |
+| `/topics/redis-vs-replicas` | Redis cache vs. read replicas |
+| `/topics/kafka-hot-partitions` | Kafka hot partitions |
+| `/topics/search-console-regex` | Search Console regex filters |
+| `/topics/model-quantization` | Model quantization |
 
 ## Run locally
 
@@ -10,6 +44,8 @@ Demos do not call APIs, models, clusters, or databases. There are no API keys an
 npm install
 npm run dev
 ```
+
+Then open the URL Vite prints.
 
 ```bash
 npm run build
@@ -64,15 +100,3 @@ New bookmarks can become pages by adding one file.
 Keep the five sections. The topic page always renders What it is, Why it matters and where it's used, How it works, Try it, and Source from the fields above.
 
 If the build fails, the loader error names the file and the missing field.
-
-## Pages
-
-- `/` — card grid, search, and category filters
-- `/topics/agent-harnesses`
-- `/topics/llm-evaluations`
-- `/topics/mcp-search-gateway`
-- `/topics/kubernetes-scheduling`
-- `/topics/redis-vs-replicas`
-- `/topics/kafka-hot-partitions`
-- `/topics/search-console-regex`
-- `/topics/model-quantization`

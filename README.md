@@ -1,6 +1,6 @@
 # Tech Demo Lab
 
-Tech Demo Lab is a portfolio web app that turns eight public engineering posts into short lessons. Each topic page explains what the idea is, why it matters, and how it works, then gives you a simulation to try in the browser.
+Tech Demo Lab is a portfolio web app that turns public engineering posts into short lessons. Each topic page explains what the idea is, why it matters, and how it works, then gives you a simulation to try in the browser.
 
 **Live demo:** https://tech-demo-lab.apps.grok.bot
 
@@ -37,6 +37,8 @@ The demos are simulated. They do not call a model, a cluster, a database, or a s
 | `/topics/kafka-hot-partitions` | Kafka hot partitions |
 | `/topics/search-console-regex` | Search Console regex filters |
 | `/topics/model-quantization` | Model quantization |
+| `/topics/spark-declarative-pipelines` | Spark Declarative Pipelines |
+| `/topics/streaming-shadow-migration` | Streaming shadow migration |
 
 ## Run locally
 

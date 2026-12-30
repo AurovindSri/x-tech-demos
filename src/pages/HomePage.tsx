@@ -26,7 +26,7 @@ export function HomePage() {
         <p className="eyebrow">A study lab for saved engineering posts</p>
         <h1>Read the idea. Then run it.</h1>
         <p className="lede">
-          Eight public posts, each turned into a short lesson and a simulation you can poke.
+          Public posts, each turned into a short lesson and a simulation you can poke.
           Filter by category, open a topic, and change the inputs until the behavior makes sense.
         </p>
       </section>

@@ -39,6 +39,9 @@ The demos are simulated. They do not call a model, a cluster, a database, or a s
 | `/topics/model-quantization` | Model quantization |
 | `/topics/spark-declarative-pipelines` | Spark Declarative Pipelines |
 | `/topics/streaming-shadow-migration` | Streaming shadow migration |
+| `/topics/tiny-gpt` | Tiny GPT from scratch |
+| `/topics/lakeflow-cdc` | Lakeflow change data capture |
+| `/topics/databricks-sql-warehouse` | Databricks SQL warehouse tuning |
 
 ## Run locally
 
@@ -89,7 +92,7 @@ A topic file default-exports one object that matches `Topic` in `src/lib/types.t
 
 ## How to add a topic
 
-New bookmarks can become pages by adding one file.
+A new public post can become a page by adding one file.
 
 1. Copy an existing file in `src/topics/`, for example `src/topics/agent-harnesses.tsx`, to a new name such as `src/topics/my-new-topic.tsx`.
 2. Change `slug`, `title`, `summary`, `category`, `tags`, and `order`.

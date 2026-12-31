@@ -508,6 +508,15 @@ h2 {
   background: var(--bad);
 }
 
+.loss-curve {
+  width: 100%;
+  max-width: 420px;
+  height: 120px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border-radius: 12px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;

@@ -23,7 +23,7 @@ export function HomePage() {
   return (
     <main id="main">
       <section className="hero">
-        <p className="eyebrow">A study lab for saved engineering posts</p>
+        <p className="eyebrow">A study lab for public engineering posts</p>
         <h1>Read the idea. Then run it.</h1>
         <p className="lede">
           Public posts, each turned into a short lesson and a simulation you can poke.

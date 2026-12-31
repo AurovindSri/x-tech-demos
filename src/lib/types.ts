@@ -1,7 +1,7 @@
 import type { ComponentType } from "react";
 
 /**
- * One saved post becomes one topic page.
+ * One public post becomes one topic page.
  *
  * Add a file under src/topics/ that default-exports a Topic.
  * The home page, filters, and routes pick it up automatically.
